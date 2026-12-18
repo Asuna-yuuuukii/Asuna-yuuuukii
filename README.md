@@ -1,16 +1,57 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://i.pinimg.com/1200x/0a/f1/0a/0af10acb6498aba14f5ad005ee3bdd0f.jpg" width="100%" alt="Anime Banner" />
+</div>
 
-<!--
-**Asuna-yuuuukii/Asuna-yuuuukii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Asuna-yuuuukii
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>アスナ  ·  developer from Paris Capitale  ·  building websites for anime fans</sub>
+
+</div>
+
+<br/>
+
+#### <code>EPISODE 01</code>  Who's this guy?
+
+<table>
+<tr>
+<td width="190" align="center" valign="middle">
+  <img src="https://camo.githubusercontent.com/60e6e43c87097698550db45827a5ae682360899427f93adcd84f2511b4c42b09/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f5364424354514f754f32416c5a595833734d2f67697068792e676966" width="170" alt="Anime GIF" />
+</td>
+<td valign="middle">
+
+```yaml
+name:   Asuna-yuuuukii
+from:   Paris Capitale 🗼
+role:   web dev
+weapon: HTML
+quest:  site vitrine
+status: one more code, then I commit
+```
+
+</td>
+</tr>
+</table>
+
+#### <code>EPISODE 02</code>  Equipment
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git&theme=dark&perline=10" />
+
+#### <code>EPISODE 03</code>  Sword Art Online
+
+<p align="left">
+<img src="https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_swordartonline/w700" width="15%" alt="Sword Art Online" />
+<img src="https://cdn.myanimelist.net/images/anime/1630/103417l.jpg" width="15%" alt="War of Underworld" />
+<img src="https://cdn.shopify.com/s/files/1/0070/1700/5113/files/SAO-progressive-poster.jpg?v=1625422312" width="15%" alt="Progressive" />
+</p>
+
+<br/>
+
+<div align="center">
+
+<img src="https://i.pinimg.com/736x/94/5b/df/945bdf4b8f26252421ec3528ca9207be.jpg" width="100%" alt="Anime Banner" />
+
+<sub>「 逃げちゃダメだ 」 — Life should be something that can hold and pass a person’s thoughts</sub>
+
+</div>
