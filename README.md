@@ -65,7 +65,7 @@ status: one more code, then I commit
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Asuna-yuuuukii&theme=tokyonight&no-frame=true&row=1&column=7" width="100%" />
+![GitHub Trophies](https://gitshine.com/trophy?username=Asuna-yuuuukii&theme=tokyonight&no-frame=true&row=1&column=7)
 
 </div>
 
