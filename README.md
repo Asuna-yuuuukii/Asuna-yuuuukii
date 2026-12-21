@@ -93,17 +93,3 @@ status: one more code, then I commit
 
 <h2 align="center"> アスナ </h2>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=3000&pause=1000&color=FFD84A&center=true&vCenter=true&width=600&lines=Learning+and+building+every+day;Creating+anime-inspired+websites;Turning+ideas+into+code;My+journey+continues..." />
-</p>
-
-<p align="center">
-  <i>we might be in a virtual world where everything is just computer data.</i>
-</p>
-
-
-<h3 align="center"></h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=600&lines=Improving+my+JavaScript+skills;Exploring+HTML;Building+creative+web+projects" />
-</p>
