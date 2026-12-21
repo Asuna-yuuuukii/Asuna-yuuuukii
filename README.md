@@ -89,14 +89,14 @@ status: one more code, then I commit
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=600&lines=Building+creative+web+projects;Exploring+new+technologies;Leveling+up+my+developer+skills" />
 </h3>
----
 
-<h2 align="center"> MY DEVELOPER JOURNEY 🗡️</h2>
+
+<h2 align="center"> アスナ 🗡️</h2>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=3000&pause=1000&color=FFD84A&center=true&vCenter=true&width=600&lines=Learning+and+building+every+day;Creating+anime-inspired+websites;Turning+ideas+into+code;My+journey+continues..." />
 </p>
 
 <p align="center">
-  <i>Every line of code is another step in my adventure.</i>
+  <i>we might be in a virtual world where everything is just computer data.</i>
 </p>
