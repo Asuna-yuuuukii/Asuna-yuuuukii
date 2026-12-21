@@ -86,3 +86,6 @@ status: one more code, then I commit
 <sub>「 逃げちゃダメだ 」 — Life should be something that can hold and pass a person’s thoughts</sub>
 
 </div>
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=600&lines=Building+creative+web+projects;Exploring+new+technologies;Leveling+up+my+developer+skills" />
+</h3>
