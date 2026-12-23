@@ -1,32 +1,30 @@
- <div align="center">
-  <img src="https://i.pinimg.com/1200x/0a/f1/0a/0af10acb6498aba14f5ad005ee3bdd0f.jpg" width="100%" alt="Anime Banner" />
-</div>
-
 <div align="center">
 
-# Asuna-yuuuukii
+<img src="https://raw.githubusercontent.com/ilianrafT0/ilianrafT0/main/75c2f842863ae2df6b3ac2d0a4d63026.png" width="100%" alt="Profile Banner">
 
-<sub>アスナ · developer from Paris Capitale · building websites for anime fans</sub>
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=600&lines=Building+creative+web+projects;Exploring+new+technologies;Leveling+up+my+developer+skills" alt="Typing SVG">
 
 </div>
 
-<br/>
+---
 
-#### <code>EPISODE 01</code> Who's this guy?
+### `EPISODE 01` Who's this guy?
 
 <table>
 <tr>
 <td width="190" align="center" valign="middle">
-  <img src="https://camo.githubusercontent.com/60e6e43c87097698550db45827a5ae682360899427f93adcd84f2511b4c42b09/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f5364424354514f754f32416c5a595833734d2f67697068792e676966" width="170" alt="Anime GIF" />
+  <img src="https://raw.githubusercontent.com/ilianrafT0/ilianrafT0/main/episode1-carre.gif" width="170" alt="Anime GIF">
 </td>
 <td valign="middle">
 
 ```yaml
-name:   Asuna-yuuuukii
+name:   ilianrafT0
 from:   Paris Capitale 🗼
 role:   web dev
-weapon: HTML
-quest:  site vitrine
+weapon: HTML / CSS / JavaScript
+quest:  creative web projects
 status: one more code, then I commit
 ```
 
@@ -34,62 +32,82 @@ status: one more code, then I commit
 </tr>
 </table>
 
-#### <code>EPISODE 02</code> Equipment
+---
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git&theme=dark&perline=10" />
-
-#### <code>EPISODE 03</code> Sword Art Online
-
-<p align="left">
-  <img src="https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_swordartonline/w700" width="15%" alt="Sword Art Online" />
-  <img src="https://cdn.myanimelist.net/images/anime/1630/103417l.jpg" width="15%" alt="War of Underworld" />
-  <img src="https://cdn.shopify.com/s/files/1/0070/1700/5113/files/SAO-progressive-poster.jpg?v=1625422312" width="15%" alt="Progressive" />
-</p>
-
-<br/>
-
-#### <code>EPISODE 04</code> GitHub Statistics
+### `EPISODE 02` Equipment
 
 <div align="center">
 
-<img src="https://github-readme-stats-asuna.vercel.app/api?username=Asuna-yuuuukii&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-stats-asuna.vercel.app/api/top-langs/?username=Asuna-yuuuukii&layout=compact&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Asuna-yuuuukii&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark&perline=10" alt="My Skills">
 
 </div>
 
-#### <code>EPISODE 05</code> Achievements
+---
+
+### `EPISODE 03` Sakurasou · Akasaka Ryuunosuke
 
 <div align="center">
 
-![GitHub Trophies](https://gitshine.com/trophy?username=Asuna-yuuuukii&theme=tokyonight&no-frame=true&row=1&column=7)
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="https://myanimelist.net/images/characters/14/315347.jpg" width="180" alt="Ryuunosuke Akasaka">
+</td>
+<td align="center" width="33%">
+<img src="https://cdn.myanimelist.net/images/anime/4/43643.jpg" width="180" alt="Sakurasou no Pet na Kanojo">
+</td>
+<td align="center" width="33%">
+<img src="https://cdn.myanimelist.net/images/manga/3/159576.jpg" width="180" alt="Sakurasou manga">
+</td>
+</tr>
+</table>
 
 </div>
 
-#### <code>EPISODE 06</code> Contribution Graph
+---
+
+### `EPISODE 04` GitHub Statistics
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Asuna-yuuuukii/Asuna-yuuuukii/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ilianrafT0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilianrafT0&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Top Languages">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ilianrafT0&theme=tokyonight&hide_border=true" alt="GitHub Streak">
 
 </div>
 
-<br/>
+---
+
+### `EPISODE 05` GitHub Achievements
 
 <div align="center">
 
-<img src="https://i.pinimg.com/736x/94/5b/df/945bdf4b8f26252421ec3528ca9207be.jpg" width="100%" alt="Anime Banner" />
-
-<sub>「 逃げちゃダメだ 」 — Life should be something that can hold and pass a person’s thoughts</sub>
+<img src="https://gitshine.com/trophy?username=ilianrafT0&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub Trophies">
 
 </div>
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=600&lines=Building+creative+web+projects;Exploring+new+technologies;Leveling+up+my+developer+skills" />
-</h3>
 
+---
 
-<h2 align="center"> アスナ </h2>
+### `EPISODE 06` Contribution Graph
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ilianrafT0/ilianrafT0/output/pacman-contribution-graph.svg" width="100%" alt="Pacman Contribution Graph">
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ilianrafT0/ilianrafT0/main/a2cb57e302787d265a332d502756c4a5.jpg" width="45%" alt="Anime artwork">
+
+<br><br>
+
+### Thanks for visiting my profile!
+
+**`ilianrafT0`** · Building my own digital universe.
+
+</div>
