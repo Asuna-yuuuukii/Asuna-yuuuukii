@@ -14,12 +14,12 @@
 
 ---
 
-### `EPISODE 01` Who's this guy?
+### `EPISODE 01` Who's this guy? 
 
 <table>
 <tr>
 <td width="190" align="center" valign="middle">
-  <img src="https://raw.githubusercontent.com/ilianrafT0/ilianrafT0/main/episode1-carre.gif" width="170" alt="Anime GIF">
+  <img src="./episode1-photo.jpg" width="170" alt="ilianrafT0">
 </td>
 <td valign="middle">
 
@@ -29,14 +29,13 @@ from:   Paris Capitale 🗼
 role:   web dev
 weapon: HTML / CSS / JavaScript
 quest:  creative web projects
-status: one more code, then I commit
+status: in tootatis, course of thought
 ```
 
 </td>
 </tr>
 </table>
 
----
 
 ### `EPISODE 02` Equipment
 
