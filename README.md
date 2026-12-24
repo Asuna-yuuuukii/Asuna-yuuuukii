@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/ilianrafT0/ilianrafT0/main/75c2f842863ae2df6b3ac2d0a4d63026.png" width="100%" alt="Profile Banner">
@@ -44,25 +45,29 @@ status: one more code, then I commit
 
 ---
 
-### `EPISODE 03` Sakurasou · Akasaka Ryuunosuke
+
+### `EPISODE 03`  Langue & informatique
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="33%">
-<img src="https://myanimelist.net/images/characters/14/315347.jpg" width="180" alt="Ryuunosuke Akasaka">
+<td align="center" width="33%" valign="middle">
+<img src="./episode3-1.webp" width="180" style="height:180px; object-fit:contain;" alt="Sakurasou scene 1">
 </td>
-<td align="center" width="33%">
-<img src="https://cdn.myanimelist.net/images/anime/4/43643.jpg" width="180" alt="Sakurasou no Pet na Kanojo">
+
+<td align="center" width="33%" valign="middle">
+<img src="./episode3-2.webp" width="180" style="height:180px; object-fit:contain;" alt="Sakurasou scene 2">
 </td>
-<td align="center" width="33%">
-<img src="https://cdn.myanimelist.net/images/manga/3/159576.jpg" width="180" alt="Sakurasou manga">
+
+<td align="center" width="33%" valign="middle">
+<img src="./episode3-3.webp" width="180" style="height:180px; object-fit:contain;" alt="Sakurasou scene 3">
 </td>
 </tr>
 </table>
 
 </div>
+
 
 ---
 
