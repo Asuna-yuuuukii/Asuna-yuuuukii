@@ -1,12 +1,15 @@
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ilianrafT0/ilianrafT0/main/75c2f842863ae2df6b3ac2d0a4d63026.png" width="100%" alt="Profile Banner">
+![ilianrafT0](https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=ilianrafT0&textBg=false)
 
-<br>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=02C931&center=true&width=435&lines=Building+creative+web+projects;Exploring+new+technologies;Leveling+up+my+developer+skills)](https://git.io/typing-svg)
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=600&lines=Building+creative+web+projects;Exploring+new+technologies;Leveling+up+my+developer+skills" alt="Typing SVG">
+</div>
 
+<div align="center">
+<a href="https://github.com/ilianrafT0">
+<img src="./photo-profil.png" alt="ilianrafT0" width="155" height="155">
+</a>
 </div>
 
 ---
@@ -45,8 +48,7 @@ status: one more code, then I commit
 
 ---
 
-
-### `EPISODE 03`  Langue & informatique
+### `EPISODE 03` Langue & informatique
 
 <div align="center">
 
@@ -67,7 +69,6 @@ status: one more code, then I commit
 </table>
 
 </div>
-
 
 ---
 
