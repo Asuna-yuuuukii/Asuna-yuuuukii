@@ -29,7 +29,7 @@ from:   Paris Capitale 🗼
 role:   web dev
 weapon: HTML / CSS / JavaScript
 quest:  creative web projects
-status: in tootatis, course of thought
+status: in toutatis, course of thought
 ```
 
 </td>
